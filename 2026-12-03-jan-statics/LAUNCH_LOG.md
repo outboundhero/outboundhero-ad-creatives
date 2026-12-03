@@ -11,3 +11,8 @@ Stories use the 9:16 image; feed and Reels use the 4:5 image.
 | 09 Past $100K | 120247750827760099 | 120247750832390099 | 5ac20f5b164ce666a699a71bc71b1429 | 0f9524f5d7122a92f3e8131bf5ce6cad |
 | 12 Lead Facts | 120247750827780099 | 120247750832800099 | 6e36f0850e69dd0206eb1b028d41a81d | 8d36d683fa2de6d308f3d0c312273efa |
 | 18 WON | 120247750827830099 | 120247750833060099 | 86b3d935742889e6e0fe2f7fa6bc888b | bd0c8028643d9422899591588ff1ba4f |
+
+## Update Dec 2, 6pm PT: merged into one ad set
+The five $20 ad sets above are PAUSED (never spent). All five ads now run in one ad set:
+OH | Jan Statics Top 5 Combined | Instant Form | $100 | Dec3 (120247751098900099), same creatives.
+Ads: Dave 120247751104280099, Will 120247751104690099, Past $100K 120247751104770099, Lead Facts 120247751105850099, WON 120247751106980099.
