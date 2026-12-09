@@ -73,3 +73,16 @@ Apple Notes "Spencer, Founder" statics. Each ad uses placement rules: 9:16 in FB
 | B3 light | f44f53f41059c59584d5110b7e800ee3 | c27dba36634628afec4a62eedcd1a6b3 | 120247654306520099 |
 
 Update Nov 25: each ad also has a Reels-only 9:16 image (`*_reels.png`, text kept above the Reels caption area). Reels hashes: A1d cf23c0f760b1acfefc219e565dadda4c, A1l afe4db7ad69b8fadc401360e0cb70981, A2d d5ffdcb101589d8678e1630787473f15, A2l 5da2ed83016adb663e8e860b1d32d3d0, A3d 72a787ece17182cc44d0571a2d3819c1, A3l a83f13ac9bbe1bf2dd73680ed6c17ac5, B1d ff2a68a226cc3e41393289d576e78585, B1l c317c8deacbfad80faeb47272f97b1f2, B2d efa250b058dd9b91cf46af8ed0269b27, B2l 8e06b305b01c490c8b7d03ece393f2db, B3d 46400c1590c53774ee347cd7327a96c0, B3l 77389501905e65153825f97b4632eac2. Published Nov 25, 2026 at $60/day per ad set.
+
+## 2026-12-08-dave-carousel: Meta image hashes
+Uploaded to ad account 741433832198140 at 1080x1350 on Dec 8, 2026. Carousel order is 01 to 07. No ad built yet.
+
+| File | Meta image hash |
+|---|---|
+| 01_iphone-headline | 9e9012cefe3ea8e477d048b73e092599 |
+| 02_reply-card-1 | 41a94f2e08d5d829300217ef7aae2a88 |
+| 03_reply-card-2 | a8f665adc619851c7a58f21cd0c24fe9 |
+| 04_reply-card-3 | 58a1b1a5293ed85945dd03f8944b0538 |
+| 05_reply-card-4 | 8b2f99cd8cea1300abc2329540e44042 |
+| 06_reply-card-5 | 25b9c1babaeb171061c63af3648d953a |
+| 07_iphone-copy | f8786c80482f928777b562ebafdcf02b |
